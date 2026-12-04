@@ -1,0 +1,72 @@
+.container {
+  width: 90%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.profile-left {
+  flex: 0 0 200px;
+}
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.profile-right {
+  flex: 1;
+}
+.profile-right h1 {
+  margin-top: 0;
+}
+.profile-right p {
+  margin: 12px 0;
+}
+.repository-section {
+  margin-top: 30px;
+}
+.repo-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.repo-table th,
+.repo-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+.repo-table th {
+  background-color: #24292f;
+  color: white;
+}
+.repo-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.repo-table a {
+  color: #0969da;
+  text-decoration: none;
+}
+.repo-table a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 700px) {
+  .profile-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .repo-table {
+    font-size: 12px;
+  }
+  .repo-table th,
+  .repo-table td {
+    padding: 6px;
+  }
+}
